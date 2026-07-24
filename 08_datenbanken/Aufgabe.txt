@@ -1,0 +1,13 @@
+Mini-Projekt
+Verwende die drei Tabellen (Kunden, Produkte, Bestellungen) und beantworte folgende Fragen nur mit SQL:
+
+1. Welcher Kunde hat den höchsten Gesamtumsatz?
+2. Welches Produkt wurde am häufigsten verkauft?
+3. Wie hoch ist der Gesamtumsatz aller Bestellungen?
+4. Wie viele Kunden haben mindestens eine Bestellung aufgegeben?
+5. Welche Kunden haben noch nie bestellt?
+6. Welche Produkte kosten mehr als der Durchschnittspreis?
+7. Welche Stadt hat die meisten Kunden?
+8. Welcher Kunde hat die meisten Bestellungen?
+9. Wie hoch ist der Durchschnittswert einer Bestellung?
+10. Zeige die Top 3 Kunden nach Umsatz.

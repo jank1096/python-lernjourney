@@ -1,0 +1,19 @@
+poject_name
+    - pyproject.toml
+    -README.md
+    - src
+        - package_name
+            - __init__.py
+            - module.py
+            - ....
+    
+
+---------------------
+pip install build
+
+python3 -m build
+
+/dist
+    - package_name.tar.gz
+
+pip install package_name.tar.gz

@@ -1,0 +1,23 @@
+# --- Lokales Archiv (Rohdaten, nicht anonymisiert, Dozentenmaterial) ---
+_archiv-lokal/
+
+# --- Dozenten-PDFs & Aufgabenblätter (Copyright: bleiben lokal) ---
+*.pdf
+
+# --- Große Datensätze & Binärdateien ---
+grosses_dataset.csv
+*.zip
+*.db
+*.db-journal
+*.numbers
+*.xlsx
+
+# --- Python-Kompilate & Umgebungen ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# --- Betriebssystem ---
+.DS_Store

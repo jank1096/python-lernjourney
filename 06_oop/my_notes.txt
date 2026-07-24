@@ -1,0 +1,85 @@
+rwx         rwx     rwx 
+Besitzer    Gruppe  andere
+rwx = 4/2/1
+
+rwx rw- rw- = 766
+
+----------------------------------------------------------
+# Setting up git
+sudo apt install git git-gui
+
+git config --global user.name "Vorname Nachname"
+git config --global user.email "your-email@mail-service.com"
+git config --global init.defaultBranch main
+
+
+ssh-keygen -t ed25519 -C "alasca2010@gmail.com"  # generate a new ssh key with github email
+
+eval "$(ssh-agent -s)"      # check if ssh work
+
+ssh-add /home/bhat/.ssh/id_ed25519      # add the new key to ssh -> bhat is my user name
+
+cat /home/bhat/.ssh/id_ed25519.pub      # show the ssh key and copy it to github
+
+ssh -T git@github.com                  # Test if the configurations works and the connection to github
+
+# We can work and clone a existing Repo
+git clone git@github.com:sycolon/py_examples.git    # we clone/copy our repo from github to our local folder
+
+git status      # see the changes we made in our local cloned repo
+git gui         # we can see the changes in a gui and make a commit message
+git push        # we pushed the commit/change to github
+
+
+
+------------------------------------------------
+# Create new local Repo
+mkdir my-projects
+cd my-projects
+git init
+
+# Add some content
+echo "# My Project" > README.md           # create readme file and add the text "# My Project" in it
+git add .      # or git add README.md     
+git commit -m "Initial Commit"           # create a commit/change message
+
+# Create a Repo on Git/Github/Codeberg/gerrit
+# Then Conenct the local repo to Git/Github
+
+git remote add origin git@github.com:username/my-project.git
+
+# Verify
+git remote -v
+
+# Now push all changes/commits to git/github
+
+git branch -M main      # set main branch if needed
+
+# push changes
+git push -u origin main
+
+
+# check that rpos are synced
+git push
+
+
+# if the Repo on git/github have some changes that you don't have it localy then
+# try
+git pull
+# if it not works then try
+git config pull.rebase false  # merge
+# if the merge not works either then a rebase should work
+git config pull.rebase true   # rebase
+
+
+-------------------------------------------------
+# Working with branches
+# create a new branch and switch to it
+git checkout -b b-python3.13
+
+# check all branches
+git branch
+
+# change to a branch
+git switch b-python3.13
+

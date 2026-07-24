@@ -1,0 +1,2 @@
+class MediumNichtVerfuegbarError(Exception):
+    pass

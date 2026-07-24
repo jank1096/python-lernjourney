@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bibApi"
+version = "0.1.0"
+
+authors = [{ name = "Abdullah", email = "a.alkhataib@bbq.de" }]
+
+description = "This is a basic Library Package"
+readme = "README.md"
+requires-python = '>=3.7'

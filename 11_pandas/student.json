@@ -1,0 +1,14 @@
+{
+    "Student": [
+        {
+            "StudentID": 1,
+            "Vorname": "Charlotte",
+            "Nachname": "von Lindstr\u00f6m"
+        },
+        {
+            "StudentID": 2,
+            "Vorname": "Bj\u00f6rn",
+            "Nachname": "B\u00f6rk"
+        }
+    ]
+}
