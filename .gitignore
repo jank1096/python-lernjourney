@@ -21,3 +21,6 @@ venv/
 
 # --- Betriebssystem ---
 .DS_Store
+
+# Weiterer grosser Datensatz (lokal behalten)
+Covid Data.csv
