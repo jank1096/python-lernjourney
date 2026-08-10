@@ -24,3 +24,6 @@ venv/
 
 # Weiterer grosser Datensatz (lokal behalten)
 Covid Data.csv
+
+# --- Dozenten-Aufgabenblaetter als Notebook (Copyright: bleiben lokal) ---
+16_projekte/Elektroautos/elektroautos_aufgabe.ipynb
