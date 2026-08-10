@@ -127,6 +127,7 @@ for chunk in pd.read_csv("datei.csv", chunksize=1000):
 | Datei | Inhalt |
 |-------|--------|
 | `speicheroptimierung.ipynb` | Notebook: Diagnose, `category`, Downcasting am Titanic-Datensatz |
+| `recap_speicheroptimierung.ipynb` | Recap mit Messwerten: Diamanten nachträglich schrumpfen (10,98 → 1,49 MB, −86 %) und Taxis über `usecols`/`dtype`/`chunksize` gar nicht erst voll laden (−95 %) |
 | `gr_ds.py` | Einlesen großer CSV mit `nrows` (Voranalyse) |
 | `grosses_dataset.csv` | Test-Datensatz (lokal, nicht im Git) |
 

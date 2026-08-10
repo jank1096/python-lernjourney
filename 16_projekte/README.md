@@ -9,3 +9,5 @@ Größere Anwendungen, die mehrere Themen des Lernpfads zusammenführen.
 - **IoT / MQTT** – Publisher/Subscriber und eine Messaging-App über einen MQTT-Broker.
 - **E-Commerce-Pipeline** – CSV nach SQL, Auswertung mit Pandas.
 - **Anforderungsanalyse & UML** – E-Scooter-Verleih-App (Use-Cases, Klassendiagramm).
+- **[Elektroautos](Elektroautos/)** – Datenanalyse von zwei rohen CSV-Teilen bis zur Auswertung:
+  Merge über Schlüsselspalte, fehlende Werte, Ausreißer, Speicheroptimierung, Feature Engineering, Visualisierung.
