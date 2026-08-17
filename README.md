@@ -26,6 +26,8 @@ Ziel: Wer sich das Repo anschaut, versteht die Themen direkt und sieht den roten
 | 14 | [Speicheroptimierung](14_speicheroptimierung/) | Datentypen und RAM-Verbrauch mit Pandas senken |
 | 15 | [Mathe & Statistik (DPA)](15_mathe-statistik-dpa/) | Logik, Mengen, Vektoren, Wahrscheinlichkeit, Stochastik |
 | 16 | [Projekte](16_projekte/) | Bibliothek, Garage, Login-App, IoT/MQTT, E-Commerce-Pipeline |
+| 17 | [Bildanalyse & Segmentierung](17_bildanalyse/) | scikit-image: Canny, Chan-Vese, Feature-Extraktion für ML |
+| 18 | [Data Warehouse & ETL](18_data-warehouse/) | OLTP/OLAP, Data Lake/Mart, Schema on read/write, ETL-Praxis mit SQLite + Pandas |
 
 ## Aufbau eines Moduls
 
@@ -44,4 +46,4 @@ NN_thema/
 
 ## Tech-Stack
 
-Python · Pandas · NumPy · Matplotlib · Seaborn · SQLite/MySQL · tkinter/PyQt · Jupyter
+Python · Pandas · NumPy · Matplotlib · Seaborn · scikit-image · scikit-learn · SQLite/MySQL · tkinter/PyQt · Jupyter

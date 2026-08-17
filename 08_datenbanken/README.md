@@ -11,3 +11,7 @@ Daten strukturiert in relationalen Datenbanken ablegen und abfragen.
 
 ## Übungen
 Mini-Bibliothek (SQLite), Verkaufsdatenbank, E-Commerce CSV→SQL-Pipeline.
+
+## Weiterführend
+Wofür man diese Bausteine im Unternehmen einsetzt – OLTP gegen OLAP, ETL,
+Data Warehouse – steht in [Modul 18](../18_data-warehouse/).
