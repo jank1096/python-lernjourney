@@ -149,6 +149,8 @@ Das SQL selbst ist **identisch**. Nur die Klammer drumherum wechselt.
 | 06 | [Statistik & Regression](06_Statistik_Korrelation_Regression_LOESUNG.ipynb) | Kennzahlen, Korrelation, `lm()` | [leer](aufgabenblaetter/06_Statistik_Korrelation_Regression_OL.ipynb) | [15](../15_mathe-statistik-dpa/) |
 | 07 | [SQL und R](07_SQL_und_R_LOESUNG.ipynb) | DBI/RSQLite, SQL vs. dplyr | [leer](aufgabenblaetter/07_SQL_und_R_OL.ipynb) | [08](../08_datenbanken/), [18](../18_data-warehouse/) |
 | 08 | [Abschlussprojekt DPA](08_Aufgabe_DPA_LOESUNG.ipynb) | kompletter Analyse-Workflow | [leer](aufgabenblaetter/08_Aufgabe_DPA_OL.ipynb) | [16](../16_projekte/) |
+| 09 | [Übung Verkaufsdaten](09_Uebung_Verkaufsdaten.ipynb) | Import, NA, Dubletten, Bericht | – | [13](../13_data-cleaning-textdaten/) |
+| 10 | [Übung Diamonds](10_Uebung_Diamonds.ipynb) | dplyr + ggplot2 auf 39.000 Zeilen | – | [11](../11_pandas/), [12](../12_seaborn-visualisierung/) |
 
 **Aufbau jedes Notebooks:** Kopf mit Ziel und DPA-Fokus → Erklärung mit
 lauffähigem Beispiel → Aufgabe 1 (Technik) und Aufgabe 2 (DPA-Praxis) →
@@ -174,6 +176,24 @@ Die Aufgaben mit Interpretationsteil sind ausformuliert beantwortet – gerade
 dort liegt die eigentliche DPA-Leistung, nicht im Code.
 
 ---
+
+## Übungsaufgaben vom 21.08.2026
+
+Zwei Aufgabenblätter aus dem Unterricht, beide vollständig gelöst.
+
+**[09 – Verkaufsdaten](09_Uebung_Verkaufsdaten.ipynb)** arbeitet die 13 Schritte
+des Aufgabenblatts ab: importieren, prüfen, bereinigen, gruppieren,
+visualisieren, Bericht. Datenbasis ist [`verkaufsdaten.csv`](verkaufsdaten.csv),
+sechs Zeilen mit zwei absichtlichen Lücken.
+
+**[10 – Diamonds](10_Uebung_Diamonds.ipynb)** filtert und aggregiert den
+`diamonds`-Datensatz aus ggplot2 (53.940 Zeilen) und erstellt Streudiagramm
+und Boxplot. Erstmals eine Datenmenge, bei der statistische Aussagen tragen.
+
+[`r_grundlagen.R`](r_grundlagen.R) ist das Mitschriftskript aus dem Unterricht,
+unverändert übernommen.
+
+Die Aufgaben-PDFs bleiben lokal (`.gitignore`).
 
 ## Stolpersteine
 

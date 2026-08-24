@@ -12,6 +12,11 @@ grosses_dataset.csv
 *.numbers
 *.xlsx
 
+# --- Von Notebooks erzeugte Artefakte (Ausgabe, keine Quelle) ---
+19_r-datenanalyse/kunden_bereinigt.csv
+19_r-datenanalyse/verkauf_bereinigt.csv
+19_r-datenanalyse/*.png
+
 # --- Python-Kompilate & Umgebungen ---
 __pycache__/
 *.pyc

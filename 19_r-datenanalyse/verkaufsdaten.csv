@@ -1,0 +1,7 @@
+Datum,Kunde,Produkt,Menge,Preis,Region
+01.01.2026,A100,Laptop,2,900,NRW
+02.01.2026,A101,Monitor,5,250,Bayern
+03.01.2026,A102,Laptop,1,900,NRW
+04.01.2026,A103,Maus,5,NA,Hessen
+05.01.2026,A104,Tastatur,10,50,Hessen
+06.01.2026,A106,NA,1,15,NRW
