@@ -6,6 +6,10 @@ zum kompletten Analyseprojekt.
 
 Alle Codebeispiele wurden gegen **R 4.6.1** ausgeführt und laufen fehlerfrei durch.
 
+**Ausführlicher Lernbericht:** [`LERNBERICHT.md`](LERNBERICHT.md) – erklärt alle
+neun Notebooks im Detail (38 Seiten als PDF gesetzt). Das gesetzte PDF bleibt
+lokal, weil `.gitignore` alle PDFs ausschließt.
+
 ---
 
 ## Warum überhaupt eine zweite Sprache
