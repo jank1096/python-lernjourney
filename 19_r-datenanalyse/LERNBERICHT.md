@@ -1625,15 +1625,17 @@ Die Notebooks liegen als **Modul 19** im Repository `python-lernjourney`:
 ```
 19_r-datenanalyse/
 |-- README.md
-|-- 00_Setup_und_Uebersicht_OL.ipynb
-|-- 01_R_Grundlagen_OL.ipynb
-|-- 02_Datenstrukturen_DataFrames_OL.ipynb
-|-- 03_Datenimport_und_Bereinigung_OL.ipynb
-|-- 04_dplyr_Datenanalyse_OL.ipynb
-|-- 05_ggplot2_Visualisierung_OL.ipynb
-|-- 06_Statistik_Korrelation_Regression_OL.ipynb
-|-- 07_SQL_und_R_OL.ipynb
-`-- 08_Aufgabe_DPA_OL.ipynb
+|-- LERNBERICHT.md
+|-- 00_Setup_und_Uebersicht_OL.ipynb      Einrichtung, zuerst ausfuehren
+|-- 01_R_Grundlagen_LOESUNG.ipynb         \
+|-- 02_Datenstrukturen_DataFrames_LOESUNG.ipynb
+|-- 03_Datenimport_und_Bereinigung_LOESUNG.ipynb
+|-- 04_dplyr_Datenanalyse_LOESUNG.ipynb    > alle Aufgaben ausgearbeitet
+|-- 05_ggplot2_Visualisierung_LOESUNG.ipynb
+|-- 06_Statistik_Korrelation_Regression_LOESUNG.ipynb
+|-- 07_SQL_und_R_LOESUNG.ipynb
+|-- 08_Aufgabe_DPA_LOESUNG.ipynb          /
+`-- aufgabenblaetter/                     leere Schuelerversionen (_OL)
 ```
 
 ## Quellen

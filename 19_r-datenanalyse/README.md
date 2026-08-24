@@ -138,17 +138,17 @@ Das SQL selbst ist **identisch**. Nur die Klammer drumherum wechselt.
 
 ## Die Notebooks
 
-| Nr | Datei | Inhalt | Verwandtes Python-Modul |
-|---|---|---|---|
-| 00 | [Setup & Übersicht](00_Setup_und_Uebersicht_OL.ipynb) | IRkernel, Pakete, Kursplan | – |
-| 01 | [R-Grundlagen](01_R_Grundlagen_OL.ipynb) | Variablen, Datentypen, Vektoren | [01](../01_python-grundlagen/), [02](../02_datentypen/) |
-| 02 | [Datenstrukturen & Data Frames](02_Datenstrukturen_DataFrames_OL.ipynb) | Tabellen, Auswahl, Faktoren | [11](../11_pandas/) |
-| 03 | [Datenimport & Bereinigung](03_Datenimport_und_Bereinigung_OL.ipynb) | CSV, NA, Dubletten, Ausreißer | [07](../07_datei-io/), [13](../13_data-cleaning-textdaten/) |
-| 04 | [Datenanalyse mit dplyr](04_dplyr_Datenanalyse_OL.ipynb) | filter, select, mutate, group_by | [11](../11_pandas/) |
-| 05 | [Visualisierung mit ggplot2](05_ggplot2_Visualisierung_OL.ipynb) | Streu-, Balken-, Boxdiagramme | [10](../10_numpy-matplotlib/), [12](../12_seaborn-visualisierung/) |
-| 06 | [Statistik & Regression](06_Statistik_Korrelation_Regression_OL.ipynb) | Kennzahlen, Korrelation, `lm()` | [15](../15_mathe-statistik-dpa/) |
-| 07 | [SQL und R](07_SQL_und_R_OL.ipynb) | DBI/RSQLite, SQL vs. dplyr | [08](../08_datenbanken/), [18](../18_data-warehouse/) |
-| 08 | [Abschlussprojekt DPA](08_Aufgabe_DPA_OL.ipynb) | kompletter Analyse-Workflow | [16](../16_projekte/) |
+| Nr | Notebook (Lösung) | Inhalt | Aufgabenblatt | Verwandtes Python-Modul |
+|---|---|---|---|---|
+| 00 | [Setup & Übersicht](00_Setup_und_Uebersicht_OL.ipynb) | IRkernel, Pakete, Kursplan | – | – |
+| 01 | [R-Grundlagen](01_R_Grundlagen_LOESUNG.ipynb) | Variablen, Datentypen, Vektoren | [leer](aufgabenblaetter/01_R_Grundlagen_OL.ipynb) | [01](../01_python-grundlagen/), [02](../02_datentypen/) |
+| 02 | [Datenstrukturen & Data Frames](02_Datenstrukturen_DataFrames_LOESUNG.ipynb) | Tabellen, Auswahl, Faktoren | [leer](aufgabenblaetter/02_Datenstrukturen_DataFrames_OL.ipynb) | [11](../11_pandas/) |
+| 03 | [Datenimport & Bereinigung](03_Datenimport_und_Bereinigung_LOESUNG.ipynb) | CSV, NA, Dubletten, Ausreißer | [leer](aufgabenblaetter/03_Datenimport_und_Bereinigung_OL.ipynb) | [07](../07_datei-io/), [13](../13_data-cleaning-textdaten/) |
+| 04 | [Datenanalyse mit dplyr](04_dplyr_Datenanalyse_LOESUNG.ipynb) | filter, select, mutate, group_by | [leer](aufgabenblaetter/04_dplyr_Datenanalyse_OL.ipynb) | [11](../11_pandas/) |
+| 05 | [Visualisierung mit ggplot2](05_ggplot2_Visualisierung_LOESUNG.ipynb) | Streu-, Balken-, Boxdiagramme | [leer](aufgabenblaetter/05_ggplot2_Visualisierung_OL.ipynb) | [10](../10_numpy-matplotlib/), [12](../12_seaborn-visualisierung/) |
+| 06 | [Statistik & Regression](06_Statistik_Korrelation_Regression_LOESUNG.ipynb) | Kennzahlen, Korrelation, `lm()` | [leer](aufgabenblaetter/06_Statistik_Korrelation_Regression_OL.ipynb) | [15](../15_mathe-statistik-dpa/) |
+| 07 | [SQL und R](07_SQL_und_R_LOESUNG.ipynb) | DBI/RSQLite, SQL vs. dplyr | [leer](aufgabenblaetter/07_SQL_und_R_OL.ipynb) | [08](../08_datenbanken/), [18](../18_data-warehouse/) |
+| 08 | [Abschlussprojekt DPA](08_Aufgabe_DPA_LOESUNG.ipynb) | kompletter Analyse-Workflow | [leer](aufgabenblaetter/08_Aufgabe_DPA_OL.ipynb) | [16](../16_projekte/) |
 
 **Aufbau jedes Notebooks:** Kopf mit Ziel und DPA-Fokus → Erklärung mit
 lauffähigem Beispiel → Aufgabe 1 (Technik) und Aufgabe 2 (DPA-Praxis) →
@@ -156,10 +156,13 @@ Zusammenfassungstabelle mit allen Befehlen des Kapitels.
 
 ### Zwei Versionen je Notebook
 
-| Suffix | Inhalt |
+| Ort | Inhalt |
 |---|---|
-| `_OL` | Schülerversion, Lösungszellen leer – zum selbst Durcharbeiten |
-| `_LOESUNG` | alle 22 Aufgaben ausgearbeitet, inkl. Interpretationstexten |
+| Hauptordner, `_LOESUNG` | alle 22 Aufgaben ausgearbeitet, inkl. Interpretationstexten |
+| `aufgabenblaetter/`, `_OL` | Schülerversionen mit leeren Lösungszellen – zum selbst Durcharbeiten |
+
+`00_Setup_und_Uebersicht_OL.ipynb` bleibt im Hauptordner: Es enthält keine
+Aufgaben, sondern die einmalige Einrichtung, die vor allem anderen kommt.
 
 Die Lösungen verwenden ausschließlich Techniken, die bis zum jeweiligen
 Notebook eingeführt wurden (Notebook 02 löst also in Base R, nicht mit dplyr).
