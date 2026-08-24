@@ -154,7 +154,21 @@ Das SQL selbst ist **identisch**. Nur die Klammer drumherum wechselt.
 lauffähigem Beispiel → Aufgabe 1 (Technik) und Aufgabe 2 (DPA-Praxis) →
 Zusammenfassungstabelle mit allen Befehlen des Kapitels.
 
-Die Lösungszellen sind bewusst leer – es sind die Schülerversionen („OL").
+### Zwei Versionen je Notebook
+
+| Suffix | Inhalt |
+|---|---|
+| `_OL` | Schülerversion, Lösungszellen leer – zum selbst Durcharbeiten |
+| `_LOESUNG` | alle 22 Aufgaben ausgearbeitet, inkl. Interpretationstexten |
+
+Die Lösungen verwenden ausschließlich Techniken, die bis zum jeweiligen
+Notebook eingeführt wurden (Notebook 02 löst also in Base R, nicht mit dplyr).
+Alle acht Lösungs-Notebooks wurden über den IRkernel ausgeführt: 126 Ausgaben,
+21 Diagramme, keine Fehler. Die genannten Zahlen sind gegen die tatsächlichen
+Ausgaben geprüft.
+
+Die Aufgaben mit Interpretationsteil sind ausformuliert beantwortet – gerade
+dort liegt die eigentliche DPA-Leistung, nicht im Code.
 
 ---
 
