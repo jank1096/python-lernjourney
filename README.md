@@ -1,7 +1,8 @@
 # Python Lernjourney – Fachinformatiker Daten- & Prozessanalyse
 
 Dokumentierter Lernweg meiner Umschulung zum Fachinformatiker (Fachrichtung Daten- und Prozessanalyse).
-Von den ersten Python-Grundlagen bis zu Datenanalyse, Datenbanken und Speicheroptimierung mit Pandas.
+Von den ersten Python-Grundlagen bis zu Datenanalyse, Datenbanken und Speicheroptimierung mit Pandas –
+seit Modul 19 ergänzt um **R** als zweite Analysesprache.
 
 Jedes Modul enthält eine eigene README mit **Konzept einfach erklärt**, dem **Code** und der **Aufgabenstellung**.
 Ziel: Wer sich das Repo anschaut, versteht die Themen direkt und sieht den roten Faden.
@@ -28,6 +29,7 @@ Ziel: Wer sich das Repo anschaut, versteht die Themen direkt und sieht den roten
 | 16 | [Projekte](16_projekte/) | Bibliothek, Garage, Login-App, IoT/MQTT, E-Commerce-Pipeline |
 | 17 | [Bildanalyse & Segmentierung](17_bildanalyse/) | scikit-image: Canny, Chan-Vese, Feature-Extraktion für ML |
 | 18 | [Data Warehouse & ETL](18_data-warehouse/) | OLTP/OLAP, Data Lake/Mart, Schema on read/write, ETL-Praxis mit SQLite + Pandas |
+| 19 | [R für Datenanalyse](19_r-datenanalyse/) | R-Grundlagen, dplyr, ggplot2, Regression, DBI – mit Python↔R-Übersetzungstabellen |
 
 ## Aufbau eines Moduls
 
@@ -47,3 +49,5 @@ NN_thema/
 ## Tech-Stack
 
 Python · Pandas · NumPy · Matplotlib · Seaborn · scikit-image · scikit-learn · SQLite/MySQL · tkinter/PyQt · Jupyter
+
+**R** · dplyr · ggplot2 · DBI/RSQLite · IRkernel
