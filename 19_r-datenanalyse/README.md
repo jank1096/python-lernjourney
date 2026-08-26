@@ -151,6 +151,7 @@ Das SQL selbst ist **identisch**. Nur die Klammer drumherum wechselt.
 | 08 | [Abschlussprojekt DPA](08_Aufgabe_DPA_LOESUNG.ipynb) | kompletter Analyse-Workflow | [leer](aufgabenblaetter/08_Aufgabe_DPA_OL.ipynb) | [16](../16_projekte/) |
 | 09 | [Übung Verkaufsdaten](09_Uebung_Verkaufsdaten.ipynb) | Import, NA, Dubletten, Bericht | – | [13](../13_data-cleaning-textdaten/) |
 | 10 | [Übung Diamonds](10_Uebung_Diamonds.ipynb) | dplyr + ggplot2 auf 39.000 Zeilen | – | [11](../11_pandas/), [12](../12_seaborn-visualisierung/) |
+| 11 | [Übung E-Commerce](11_Uebung_ECommerce_Analytics.ipynb) | KPIs, `lm()` und `glm()`, Odds Ratios | – | [15](../15_mathe-statistik-dpa/) |
 
 **Aufbau jedes Notebooks:** Kopf mit Ziel und DPA-Fokus → Erklärung mit
 lauffähigem Beispiel → Aufgabe 1 (Technik) und Aufgabe 2 (DPA-Praxis) →
@@ -192,6 +193,12 @@ und Boxplot. Erstmals eine Datenmenge, bei der statistische Aussagen tragen.
 
 [`r_grundlagen.R`](r_grundlagen.R) ist das Mitschriftskript aus dem Unterricht,
 unverändert übernommen.
+
+**[11 – E-Commerce Analytics](11_Uebung_ECommerce_Analytics.ipynb)** (25.08.2026)
+bearbeitet die drei Teile des Aufgabenblatts: KPI-Aggregation je Kundensegment,
+zwei Diagramme fürs Management und zwei Regressionsmodelle. Neu gegenüber dem
+bisherigen Stoff sind die **logistische Regression** (`glm`, `family = binomial`)
+und **Odds Ratios**; `lm()` kennen wir aus Notebook 06.
 
 Die Aufgaben-PDFs bleiben lokal (`.gitignore`).
 
