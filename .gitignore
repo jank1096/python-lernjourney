@@ -17,6 +17,10 @@ grosses_dataset.csv
 19_r-datenanalyse/verkauf_bereinigt.csv
 19_r-datenanalyse/*.png
 
+# --- Julia: grosser Datensatz und erzeugte Grafiken ---
+20_julia/olist_customers_dataset.csv
+20_julia/*.png
+
 # --- Python-Kompilate & Umgebungen ---
 __pycache__/
 *.pyc

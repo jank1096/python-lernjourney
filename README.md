@@ -30,6 +30,7 @@ Ziel: Wer sich das Repo anschaut, versteht die Themen direkt und sieht den roten
 | 17 | [Bildanalyse & Segmentierung](17_bildanalyse/) | scikit-image: Canny, Chan-Vese, Feature-Extraktion für ML |
 | 18 | [Data Warehouse & ETL](18_data-warehouse/) | OLTP/OLAP, Data Lake/Mart, Schema on read/write, ETL-Praxis mit SQLite + Pandas |
 | 19 | [R für Datenanalyse](19_r-datenanalyse/) | R-Grundlagen, dplyr, ggplot2, Regression, DBI – mit Python↔R-Übersetzungstabellen |
+| 20 | [Julia](20_julia/) | DataFrames.jl, CSV.jl, Plots.jl – Olist-Kundenanalyse |
 
 ## Aufbau eines Moduls
 
@@ -51,3 +52,5 @@ NN_thema/
 Python · Pandas · NumPy · Matplotlib · Seaborn · scikit-image · scikit-learn · SQLite/MySQL · tkinter/PyQt · Jupyter
 
 **R** · dplyr · ggplot2 · DBI/RSQLite · IRkernel
+
+**Julia** · DataFrames.jl · CSV.jl · Plots.jl
